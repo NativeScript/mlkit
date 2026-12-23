@@ -312,7 +312,7 @@ interface StillImageDetectionOptions {
   };
   faceDetection?: {
     faceTracking?: boolean;
-    minimumFaceSize: ?number;
+    minimumFaceSize?: number;
     detectionMode?: 'fast' | 'accurate';
     landmarkMode?: 'all' | 'none';
     contourMode?: 'all' | 'none';

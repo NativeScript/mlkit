@@ -1,9 +1,9 @@
 {
   "name": "@nativescript/mlkit-barcode-scanning",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "description": "NativeScript MLKit Barcode Scanner module",
   "main": "index",
-  "typings": "index.d.ts",
+  "types": "index.d.ts",
   "nativescript": {
     "platforms": {
       "ios": "6.0.0",
