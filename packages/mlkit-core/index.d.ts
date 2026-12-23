@@ -8,7 +8,7 @@ export interface StillImageDetectionOptions {
   };
   faceDetection?: {
     faceTracking?: boolean;
-    minimumFaceSize: ?number;
+    minimumFaceSize?: number;
     detectionMode?: 'fast' | 'accurate';
     landmarkMode?: 'all' | 'none';
     contourMode?: 'all' | 'none';
@@ -31,7 +31,6 @@ export interface DetectionEvent extends EventData {
   data: { [key: string]: any } | Array<{ [key: string]: any }>;
   type: DetectionType;
 }
-
 
 export { BarcodeFormats, barcodeFormatsProperty, CameraPosition, cameraPositionProperty, DetectionType, faceDetectionMinFaceSizeProperty, faceDetectionPerformanceModeProperty, faceDetectionTrackingEnabledProperty, imageLabelerConfidenceThresholdProperty as imageLablerConfidenceThresholdProperty, objectDetectionClassifyProperty, objectDetectionMultipleProperty } from './common';
 export declare class MLKitView extends MLKitViewBase {
